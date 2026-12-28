@@ -1,0 +1,8 @@
+HOW TO USE
+1. Extract the ZIP. The TYRANT-CITY-HUSTLE folder is the project root.
+2. Windows: open WINDOWS-PLAY and double-click tyrant.exe (not tested on Windows).
+3. To build: open the folder in your editor or a terminal and run the commands in README.md.
+4. GitHub: create an empty repository, then in the folder run:
+   git init && git add . && git commit -m "First version" && git branch -M main
+   git remote add origin <your repository URL> && git push -u origin main
+   Do not commit WINDOWS-PLAY (.gitignore already skips .exe files; delete the folder first).

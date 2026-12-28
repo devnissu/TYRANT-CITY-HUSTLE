@@ -1,0 +1,5 @@
+build/
+*.sav
+*.sav.tmp
+settings.txt
+*.exe

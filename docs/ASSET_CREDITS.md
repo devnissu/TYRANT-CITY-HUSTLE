@@ -1,0 +1,3 @@
+- assets/sprites/urban.png: "RPG Urban Pack" by Kenney (https://kenney.nl/assets/rpg-urban-pack), license CC0 1.0. Copy obtained from the GitHub repository PBMCube/kenney-rpg-urban-pack-phaser-game.
+- assets/sounds/*.wav: synthesised for this project by scripts/make_sounds.py.
+- Font: raylib built-in default font. Library: raylib (zlib license).
